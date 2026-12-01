@@ -1,0 +1,3 @@
+[tools]
+dart = "latest"
+rust = "latest"
